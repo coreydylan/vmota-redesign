@@ -6,7 +6,7 @@ import Hero from '@/components/ui/Hero';
 import { motion } from 'framer-motion';
 import {
   Clock, MapPin, Car, Train, Phone, Mail,
-  Wheelchair, Baby, Camera, Coffee, Users, Calendar
+  Accessibility, Baby, Camera, Coffee, Users, Calendar
 } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import { SITE_CONFIG } from '@/lib/constants';
@@ -236,7 +236,7 @@ export default function VisitPage() {
                 <h2 className="text-2xl font-serif font-semibold mb-6">Accessibility</h2>
                 <div className="space-y-4">
                   <div className="flex items-start gap-3">
-                    <Wheelchair className="w-5 h-5 text-vmota-blue mt-1" />
+                    <Accessibility className="w-5 h-5 text-vmota-blue mt-1" />
                     <div>
                       <p className="font-medium">Wheelchair Accessible</p>
                       <p className="text-vmota-gray-600 text-sm">
